@@ -1,32 +1,85 @@
-<h1 align="center">Hi 👋, I'm Durgesh Kumar Nishad</h1>
-<h3 align="center">I am a full-stack developer with a dedicated focus on building robust, user-friendly web solutions using Spring Boot, React, and MySQL. I'm here to take your projects to the next level.
-</h3>
+# Hi 👋, I'm Durgesh Kumar Nishad
 
-<img  align="right"  alt="CODING" width="400" src="https://github.com/durgesh4040/durgesh4040/blob/99ddf5a388420b84acc177ed03b632ed423f9241/0_7Q3yvSIv_t0ioJ-Z.gif"
-/>
+### Backend-focused Full Stack Developer | Node.js | TypeScript | SaaS
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=durgesh4040&label=Profile%20views&color=0e75b6&style=flat" alt="durgesh4040" /> </p>
+I am a software developer with **2+ years of professional experience** building backend applications, RESTful APIs, and multi-tenant SaaS solutions.
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+Currently working at **Spirehubs Software Pvt. Ltd.**, focusing on backend engineering, database optimization, API development, and scalable application architecture.
 
-- 🔭 I’m currently working on backend development projects
-- 👨‍💻 I'm currently learning **REACT**
-- 👯 I’m willing to collaborate on building communities, and open-source project
-- 💬 Ask me about **springboot,react,java**
-- 📫 How to reach me **durgesh404011@gmail.com**
+\<img align="right" alt="Coding" width="350" src="[https://github.com/durgesh4040/durgesh4040/blob/99ddf5a388420b84acc177ed03b632ed423f9241/0_7Q3yvSIv_t0ioJ-Z.gif](https://github.com/durgesh4040/durgesh4040/blob/99ddf5a388420b84acc177ed03b632ed423f9241/0_7Q3yvSIv_t0ioJ-Z.gif)" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/durgesh-kumar-nishad/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="durgesh kumar nishad" height="30" width="40" /></a>
-<a href="https://leetcode.com/dkn-/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="durgesh" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/durgesh404011" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="durgesh404011" height="30" width="40" /></a>
-</p>
+- 🔭 Working on scalable backend and SaaS applications
+- 💻 Specialized in Node.js, Express.js and TypeScript
+- 🏗️ Experienced in REST APIs, multi-tenant architecture and RBAC
+- ⚡ Working with Redis, BullMQ and RabbitMQ
+- 🗄️ Interested in database design and query optimization
+- ☁️ Deploying applications using AWS, Docker and Nginx
+- 🌱 Exploring Microservices, System Design and AI integration
+- 🤝 Open to collaborating on backend and open-source projects
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+### 🛠️ Tech Stack
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=durgesh4040&show_icons=true&locale=en&layout=compact" alt="durgesh4040" /></p>
+**Languages**
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=durgesh4040&show_icons=true&locale=en" alt="durgesh4040" /></p>
+\<p> \<img src="[https://skillicons.dev/icons?i=js,ts](https://skillicons.dev/icons?i=js,ts)" /> \</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=durgesh4040&" alt="durgesh4040" /></p>
+**Backend Development**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" /> \</p>
+
+**Databases & ORM**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma)" /> \</p>
+
+**Messaging & Background Processing**
+
+- BullMQ
+- RabbitMQ
+- Redis
+
+**Cloud & DevOps**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=aws,docker,nginx,linux,git,github](https://skillicons.dev/icons?i=aws,docker,nginx,linux,git,github)" />
+\</p>
+
+**Frontend**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,bootstrap](https://skillicons.dev/icons?i=html,css,react,nextjs,bootstrap)" />
+\</p>
+
+### 🚀 Areas of Expertise
+
+- Backend API Development
+- Multi-tenant SaaS Architecture
+- Authentication & Authorization (JWT, RBAC)
+- Database Design & Query Optimization
+- Asynchronous Job Processing
+- Payment Gateway & Webhook Integration
+- Excel Import/Export and PDF Generation
+- Application Deployment & Production Support
+
+### 🏆 Achievements
+
+- GeeksforGeeks Rank 64
+- 3-Star Coder on GeeksforGeeks
+- Top 10 – Hack Innovate Hackathon
+
+### 📊 GitHub Statistics
+
+\<p> \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=durgesh4040&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=durgesh4040\&show_icons=true\&theme=github_dark\&hide_border=true)" /> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=durgesh4040&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=durgesh4040\&layout=compact\&theme=github_dark\&hide_border=true)" /> \</p>
+
+\<p> \<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=durgesh4040&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=durgesh4040\&theme=github-dark-blue\&hide_border=true)" /> \</p>
+
+### 🤝 Connect With Me
+
+\<p align="left"> \<a href="[https://www.linkedin.com/in/durgesh-kumar-nishad/](https://www.linkedin.com/in/durgesh-kumar-nishad/)"> \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" /> \</a> \<a href="[https://leetcode.com/dkn-/](https://leetcode.com/dkn-/)"> \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" /> \</a> \<a href="[https://auth.geeksforgeeks.org/user/durgesh404011](https://auth.geeksforgeeks.org/user/durgesh404011)"> \<img src="[https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge\&logo=geeksforgeeks\&logoColor=white)" /> \</a> \</p>
+
+📧 **Email:** [durgesh404011@gmail.com](mailto\:durgesh404011@gmail.com)
+
+---
+
+\<p align="center">
+\<b>Building scalable backend systems, solving engineering problems, and learning every day.\</b>
+\</p>
